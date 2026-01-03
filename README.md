@@ -2,6 +2,10 @@
 
 A modern, responsive e-commerce product dashboard built with React, TypeScript, and Redux Toolkit. Browse products from the Fake Store API with advanced filtering, sorting, and favorites functionality.
 
+## 🌐 Live Demo
+
+Check out the live application: [https://neura-dashboard.vercel.app/](https://neura-dashboard.vercel.app/)
+
 ## 🚀 Features
 
 - **Product Catalog**: Browse a comprehensive list of products with detailed information
